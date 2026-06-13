@@ -1,0 +1,23 @@
+[
+  {
+    "id": "spiritual-essence",
+    "heading": "The Spiritual Heart of the Sacred River",
+    "body": "Rising gracefully from the stone ghats, Varanasi stands as one of the oldest continuously inhabited cities on earth. At Kashi Manor, the eternal rhythm of the Ganges beats right outside your window. The soft chime of temple bells, the smell of burning incense, and the distant, melodic chanting of the Ganga Aarti at dusk create an ethereal atmosphere that transcends time.",
+    "imageUrl": "https://images.unsplash.com/photo-1561361513-2d000a50f0db?auto=format&fit=crop&w=1200&q=80",
+    "layoutVariant": "image-left"
+  },
+  {
+    "id": "restored-legacy",
+    "heading": "An Architectural Legacy Restored",
+    "body": "Once a majestic 18th-century sanctuary for royal travelers, Kashi Manor has been meticulously restored to preserve its sandstone pillars, internal courtyard architecture, and high arches. Skilled local artisans spent years bringing the complex stone lattice-work and hand-crafted murals back to life, marrying heritage aesthetics with the quiet luxury of modern luxury living.",
+    "imageUrl": "https://images.unsplash.com/photo-1598977123418-45f04b6140bb?auto=format&fit=crop&w=1200&q=80",
+    "layoutVariant": "image-right"
+  },
+  {
+    "id": "sunrise-rituals",
+    "heading": "Dawn on the Ghats: A Visual Symphony",
+    "body": "Witness the city awaken in a wash of gold and violet. Our private wooden country boat takes you along the riverbanks as the morning sun casts a shimmering light on the ancient sandstone facades. Return to the manor to find steaming cups of ginger chai and fresh Banarasi breakfast waiting in our quiet courtyard garden.",
+    "imageUrl": "https://images.unsplash.com/photo-1590001155093-a3c66ab0c3ff?auto=format&fit=crop&w=1200&q=80",
+    "layoutVariant": "image-left"
+  }
+]

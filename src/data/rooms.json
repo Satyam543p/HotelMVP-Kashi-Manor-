@@ -1,0 +1,83 @@
+[
+  {
+    "id": "maharaja-suite",
+    "name": "The Maharaja Suite",
+    "tagline": "The Crown Jewel of Kashi Manor",
+    "description": "An imperial sanctuary featuring original 18th-century archways, hand-carved teak furniture, and uninterrupted vistas of the sacred Ganges. Indulge in royal Banarasi hospitality with dedicated 24/7 personal butler service.",
+    "pricePerNight": 45000,
+    "images": [
+      "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "river-view",
+      "private-balcony",
+      "heritage-decor",
+      "butler-service",
+      "complimentary-breakfast",
+      "air-conditioning",
+      "wifi",
+      "bath-tub"
+    ],
+    "maxGuests": 3
+  },
+  {
+    "id": "heritage-suite",
+    "name": "The Heritage Suite",
+    "tagline": "Restored Grandeur & Timeless Comfort",
+    "description": "Exquisite rooms preserving the original stone walls of the haveli. Decorated with silk tapestries and antique brass artifacts, this suite offers a seamless transition between Varanasi's rich past and modern five-star comfort.",
+    "pricePerNight": 32000,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "heritage-decor",
+      "private-balcony",
+      "complimentary-breakfast",
+      "air-conditioning",
+      "wifi",
+      "minibar",
+      "bath-tub"
+    ],
+    "maxGuests": 2
+  },
+  {
+    "id": "ganga-view-room",
+    "name": "Ganga-View Room",
+    "tagline": "Sunrise Over the Sacred River",
+    "description": "Designed to frame the morning sun rising over the Ganges ghats. Wake up to the gentle echoes of temple bells and witness the spiritual morning Aarti directly from your private bay window.",
+    "pricePerNight": 26000,
+    "images": [
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "river-view",
+      "complimentary-breakfast",
+      "air-conditioning",
+      "wifi",
+      "minibar"
+    ],
+    "maxGuests": 2
+  },
+  {
+    "id": "riverside-cottage",
+    "name": "Riverside Cottage",
+    "tagline": "A Private Garden Sanctuary",
+    "description": "Nestled in the lush, manicured courtyards of the manor, these private cottages provide an intimate escape with a private patio and immediate access to the river walk.",
+    "pricePerNight": 20000,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "amenities": [
+      "private-balcony",
+      "complimentary-breakfast",
+      "air-conditioning",
+      "wifi",
+      "minibar"
+    ],
+    "maxGuests": 2
+  }
+]

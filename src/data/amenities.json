@@ -1,0 +1,38 @@
+{
+  "river-view": {
+    "label": "Ganges River View",
+    "icon": "Waves"
+  },
+  "private-balcony": {
+    "label": "Private Balcony",
+    "icon": "DoorOpen"
+  },
+  "heritage-decor": {
+    "label": "Heritage Architecture",
+    "icon": "Palmtree"
+  },
+  "butler-service": {
+    "label": "24/7 Butler Service",
+    "icon": "Sparkles"
+  },
+  "complimentary-breakfast": {
+    "label": "Gourmet Breakfast Included",
+    "icon": "Coffee"
+  },
+  "air-conditioning": {
+    "label": "Climate Control",
+    "icon": "Wind"
+  },
+  "wifi": {
+    "label": "High-Speed Wi-Fi",
+    "icon": "Wifi"
+  },
+  "minibar": {
+    "label": "Bespoke Minibar",
+    "icon": "CupSoda"
+  },
+  "bath-tub": {
+    "label": "Luxury Soaking Tub",
+    "icon": "Bath"
+  }
+}
